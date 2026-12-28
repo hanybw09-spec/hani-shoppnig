@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171512">
+  <meta name="description" content="HANI Shopping — تسوّق بسهولة واستلم طلبك عند باب البيت.">
+  <title>HANI Shopping | هاني للتسوق</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="HANI Shopping home">
+      <span class="bag-mark" aria-hidden="true">H</span>
+      <span><strong>HANI</strong><small>SHOPPING</small></span>
+    </a>
+    <nav class="nav-links"><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a><a href="#about" data-ar="من نحن" data-en="About">من نحن</a></nav>
+    <div class="header-actions">
+      <button id="langBtn" class="lang-btn" type="button">EN</button>
+      <button id="cartOpen" class="cart-btn" type="button"><span data-ar="السلة" data-en="Cart">السلة</span> <b id="cartCount">0</b></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow" data-ar="تسوّق براحتك" data-en="SHOP AT YOUR PACE">تسوّق براحتك</span>
+        <h1 data-ar="كل احتياجاتك،<br>في <em>مكان واحد.</em>" data-en="Everything you need,<br>in <em>one place.</em>">كل احتياجاتك،<br>في <em>مكان واحد.</em></h1>
+        <p data-ar="اختيارات مميزة وأسعار واضحة وتوصيل لحد بابك." data-en="Great finds, clear prices and delivery right to your door.">اختيارات مميزة وأسعار واضحة وتوصيل لحد بابك.</p>
+        <a class="primary-btn" href="#products" data-ar="تسوّق الآن ↙" data-en="Shop now ↙">تسوّق الآن ↙</a>
+      </div>
+      <div class="hero-art" aria-label="Shopping bag illustration">
+        <div class="sun-disc"></div><div class="hero-bag"><div class="bag-handle"></div><span>HANI</span><small>SHOPPING</small></div>
+        <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✧</span>
+      </div>
+      <div class="hero-foot"><span>01 / EVERYDAY FINDS</span><span data-ar="السودان • الدفع عند الاستلام" data-en="SUDAN • CASH ON DELIVERY">السودان • الدفع عند الاستلام</span></div>
+    </section>
+    <section class="shop-section" id="products">
+      <div class="section-head"><div><span class="eyebrow" data-ar="اختياراتنا" data-en="THE COLLECTION">اختياراتنا</span><h2 data-ar="اكتشف المنتجات" data-en="Discover products">اكتشف المنتجات</h2></div><p data-ar="اختار حاجتك وأضفها للسلة." data-en="Find what you love and add it to your cart.">اختار حاجتك وأضفها للسلة.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all" data-ar="الكل" data-en="All">الكل</button>
+        <button class="filter" data-category="fashion" data-ar="موضة" data-en="Fashion">موضة</button>
+        <button class="filter" data-category="home" data-ar="للمنزل" data-en="Home">للمنزل</button>
+        <button class="filter" data-category="accessories" data-ar="إكسسوارات" data-en="Accessories">إكسسوارات</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note" data-ar="المنتجات المعروضة أمثلة تجريبية — أضف منتجاتك الحقيقية من لوحة الإدارة عند تجهيز النظام." data-en="These are sample products. Your real catalog can be added when the admin system is connected.">المنتجات المعروضة أمثلة تجريبية — أضف منتجاتك الحقيقية من لوحة الإدارة عند تجهيز النظام.</p>
+    </section>
+    <section class="promise" id="about"><div class="promise-icon">✳</div><div><span class="eyebrow" data-ar="تجربة أسهل" data-en="MADE EASY">تجربة أسهل</span><h2 data-ar="اطلب. ونحن نوصّل." data-en="You order. We deliver.">اطلب. ونحن نوصّل.</h2></div><p data-ar="اطلب المنتجات وأرسل بيانات التوصيل. الدفع عند الاستلام، والتوصيل عبر مندوبين مستقلين بعد تأكيد الطلب." data-en="Place your order and share your delivery details. Pay on delivery, with independent couriers after order confirmation.">اطلب المنتجات وأرسل بيانات التوصيل. الدفع عند الاستلام، والتوصيل عبر مندوبين مستقلين بعد تأكيد الطلب.</p></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="bag-mark">H</span><span><strong>HANI</strong><small>SHOPPING</small></span></a><span>© 2026 HANI Shopping</span><span data-ar="صُنع بحب في السودان" data-en="Made with care in Sudan">صُنع بحب في السودان</span></footer>
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><h2 data-ar="سلة التسوق" data-en="Your cart">سلة التسوق</h2><button id="cartClose" class="close-btn" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total"><span data-ar="الإجمالي" data-en="Total">الإجمالي</span><strong id="cartTotal">0 SDG</strong></div>
+    <form id="orderForm" class="order-form">
+      <h3 data-ar="بيانات التوصيل" data-en="Delivery details">بيانات التوصيل</h3>
+      <label><span data-ar="الاسم" data-en="Name">الاسم</span><input name="name" required placeholder="الاسم الكامل"></label>
+      <label><span data-ar="رقم الهاتف" data-en="Phone number">رقم الهاتف</span><input name="phone" type="tel" required placeholder="09XXXXXXXX"></label>
+      <label><span data-ar="العنوان" data-en="Delivery address">العنوان</span><textarea name="address" required rows="2" placeholder="المدينة، الحي، أقرب علامة"></textarea></label>
+      <button class="primary-btn submit-order" type="submit" data-ar="إرسال الطلب عبر واتساب" data-en="Send order via WhatsApp">إرسال الطلب عبر واتساب</button>
+      <small data-ar="الدفع عند الاستلام • سيتم فتح واتساب لإرسال تفاصيل الطلب" data-en="Cash on delivery • WhatsApp will open with your order details">الدفع عند الاستلام • سيتم فتح واتساب لإرسال تفاصيل الطلب</small>
+    </form>
+  </aside>
+  <script src="app.js"></script>
+</body>
+</html>
