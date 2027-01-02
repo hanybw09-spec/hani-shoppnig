@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071522"><meta name="description" content="HANI SHOP — سوق سوداني متكامل. منتجات وخدمات وتوصيل.">
+<meta name="theme-color" content="#071522"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="app-shell.css"><meta name="description" content="HANI SHOP — سوق سوداني متكامل. منتجات وخدمات وتوصيل.">
 <title>HANI SHOP | سوق سوداني متكامل</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -32,5 +32,5 @@
 </main>
 <footer><div class="footer-brand">HANI <em>SHOP</em><small>سوق سوداني متكامل</small></div><span>© 2026 HANI SHOP</span><span>صُنع بحب في السودان 🇸🇩</span></footer>
 <div class="backdrop" id="backdrop"></div><aside class="drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><h2>سلة التسوق</h2><button id="cartClose" class="close">×</button></div><div id="cartItems" class="cart-items"></div><div class="total"><span>الإجمالي</span><b id="cartTotal">0 ج.س</b></div><form id="orderForm"><h3>بيانات التوصيل</h3><label>الاسم<input name="name" required placeholder="الاسم الكامل"></label><label>رقم الهاتف<input name="phone" type="tel" required placeholder="09XXXXXXXX"></label><label>العنوان<textarea name="address" required rows="2" placeholder="المدينة، الحي، أقرب علامة"></textarea></label><button class="gold-btn submit" type="submit">إرسال الطلب عبر واتساب</button><small>الدفع عند الاستلام • سيتم فتح واتساب برسالة جاهزة</small></form></aside>
-<script src="app.js"></script>
+<nav class="mobile-dock" aria-label="التنقل الرئيسي"><a href="#home" class="dock-item active"><span>⌂</span><small>الرئيسية</small></a><a href="#categories" class="dock-item"><span>▦</span><small>الأقسام</small></a><a href="#products" class="dock-item"><span>⌕</span><small>تسوّق</small></a><a href="#services" class="dock-item"><span>✦</span><small>الخدمات</small></a><button type="button" class="dock-item" id="dockCart"><span>🛒</span><small>السلة</small></button></nav><script src="app.js"></script><script src="app-shell.js"></script>
 </body></html>
